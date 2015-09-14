@@ -77,15 +77,15 @@ Para hacer uso del autocompletado se debe teclear SPACE + CTRL, al igual que par
 
 Algunas las funciones de autocompletado disponibles son:
 
-Autocompletado en la creación de una variable.
+* Autocompletado en la creación de una variable.
 
-Autocompletado en los parámetros de un subproceso.
+* Autocompletado en los parámetros de un subproceso.
 
-Autocompletado de los campos de un registro.
+* Autocompletado de los campos de un registro.
 
-Autocompletado de las llamadas a subprocesos.
+* Autocompletado de las llamadas a subprocesos.
 
-Autocompletado de los módulos disponibles para importar.
+* Autocompletado de los módulos disponibles para importar.
   
 
 **2.** Corrección rápida de errores:
@@ -165,10 +165,10 @@ Finalmente, accediendo al análisis de cada proyecto se podrá visualizar los da
 
 El conjunto de métricas disponibles es:
 
-Métrica que determina si el nombre de una variable es demasiado extenso.
+* Métrica que determina si el nombre de una variable es demasiado extenso.
 
-Métrica que determina si se hace un uso excesivo de las variables globales.  
+* Métrica que determina si se hace un uso excesivo de las variables globales.  
 
-Métrica que determina si el programa principal contiene demasiada funcionalidad.
+* Métrica que determina si el programa principal contiene demasiada funcionalidad.
 
-Métrica que determina si se hace uso de la especificación (comentarios descriptivos previos a cada subproceso) correctamente.
+* Métrica que determina si se hace uso de la especificación (comentarios descriptivos previos a cada subproceso) correctamente.
