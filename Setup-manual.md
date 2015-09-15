@@ -1,5 +1,5 @@
 
-## **1. Download and install JDK 8 (Java Development Kit).**
+### **1. Download and install JDK 8 (Java Development Kit).**
 
 
 To download the JDK 8 you can access Oracle's official website:
@@ -8,13 +8,13 @@ To download the JDK 8 you can access Oracle's official website:
 [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 
-## **2. Download and install a C/C++ compiler.**
+### **2. Download and install a C/C++ compiler.**
 
 
 For the plugin works properly you must install a C/C++ compiler in your preferred operating system.
 
 
-### **2.1. Windows**
+#### **2.1. Windows**
 
 
 In this case, the application that you must install will be Cygwin 2.1.0: 
@@ -36,7 +36,7 @@ Finally, when the installation is complete you must be exported in the PATH syst
 `C:\textbackslash cygwin64\textbackslash bin`
 
 
-### **2.2. Linux**
+#### **2.2. Linux**
 
 In this case, tests were performed in a Ubuntu distribution, but the procedure for other distributions is the same or very similar.
 
@@ -53,7 +53,7 @@ To install the GNU C/C++ compiler (GCC) 5.2 should perform the following command
 `make -v (orden para verificar que se ha instalado correctamente)`
 
 
-### **2.3. MacOS**
+#### **2.3. MacOS**
 
 In Mac OS simply install Xcode 6.4.
 
@@ -64,7 +64,7 @@ https://itunes.apple.com/es/app/xcode/id497799835?mt=12
 This application includes a compiler of C/C++, among many other utilities.
 
 
-## **3. Download and install Eclipse IDE for C/C++ Developers.**
+### **3. Download and install Eclipse IDE for C/C++ Developers.**
 
 
 To download "Eclipse IDE for C/C++ Developers" can access the Eclipse official website:
@@ -72,7 +72,7 @@ To download "Eclipse IDE for C/C++ Developers" can access the Eclipse official w
 https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/marsr
 
 
-## **4. Download and install the application plugins (Vary).**
+### **4. Download and install the application plugins (Vary).**
 
 
 First, install the Xtext plugin for Eclipse. For it is will be downloaded from the Install new software option (see figure below).
@@ -87,7 +87,7 @@ Finally, you must copy all .jar files related to the plugin Vary in the plugins 
 
 ![Directorio plugins para la instalación en Eclipse](https://www.assembla.com//spaces/cplie/documents/aZH8xWvnar5BHtdmr6bg7m/download/aZH8xWvnar5BHtdmr6bg7m)      
 
-## **5. Configuration to measure the quality of the algorithms from SonarQube.**
+### **5. Configuration to measure the quality of the algorithms from SonarQube.**
 
 
 First, you must perform configuration SonarQube server from which you will see the results of the measurements.
