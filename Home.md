@@ -5,3 +5,5 @@ Environment based on Eclipse IDE for improving computer programming learning. Th
 ![Vary en Eclipse](https://www.assembla.com//spaces/cplie/documents/aiCX1guPWr5BWEdmr6CpXy/download/aiCX1guPWr5BWEdmr6CpXy)
 
 This work has been funded by the Consejería de Economía, Innovación, Ciencia y Empleo de la Junta de Andalucía thought the University of Cadiz Innovation in Education 2013/14 programme, project "Desarrollo y evaluación de un entorno para la mejora del aprendizaje de la programación" ((ref. AAA_14_012).
+
+![Logo de la Universidad de Cádiz](http://enfermeriayfisioterapia.uca.es/logo.jpg)
