@@ -53,7 +53,7 @@ To install the GNU C/C++ compiler (GCC) 5.2 should perform the following command
 `make -v (orden para verificar que se ha instalado correctamente)`
 
 
-#### **2.3. MacOS**
+#### **2.3. Mac OS**
 
 In Mac OS simply install Xcode 6.4.
 
